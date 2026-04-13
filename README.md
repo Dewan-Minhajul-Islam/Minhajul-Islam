@@ -11,7 +11,7 @@
 
 ## 📄 My Resume
 
-👉 [Download My Resume]([./YourName_Resume.pdf](https://github.com/Dewan-Minhajul-Islam/Minhajul-Islam/blob/main/MINHAJ_Resume.pdf))
+👉 [Download My Resume](./MINHAJ_Resume.pdf)
 
 ---
 
@@ -32,5 +32,5 @@
 
 ## 📫 Contact Me
 
-* Email: [Mail to:](dewan.minhajul@gmail.com)
+* Email: [dewan.minhajul@gmail.com](mailto:dewan.minhajul@gmail.com)
 * LinkedIn: [My-link](https://www.linkedin.com/in/minhajul-islam-a8905b17b)
