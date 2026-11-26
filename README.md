@@ -11,7 +11,7 @@
 
 ## 📄 My Resume
 
-👉 [Download My Resume](./MINHAJ_Resume.pdf)
+👉 [Download My Resume](./Dewan_Minhajul_Islam_ATS_Friendly_CV.pdf)
 
 ---
 
